@@ -67,21 +67,56 @@ body{background:#fff}.site-head{padding:24px 0}.brand strong{font-weight:600}.br
 .curriculum-links{background:transparent;color:#fff}.curriculum-links h3{font-size:24px;color:#fff;margin-bottom:16px}.curriculum-links>p{font-size:14px;color:#d1d2e0}.official-course-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}.official-course-links a{display:inline-block;padding:14px 20px;border:1px solid #8d93b1;color:#fff;font-size:14px;text-decoration:none}.official-course-links a:hover{background:#303454}@media(max-width:760px){.official-course-links{flex-direction:column}}
 #ibma-course #curriculum{background:transparent;color:#fff;padding:28px 0 0}#ibma-course #curriculum h3{color:#fff}#ibma-course #curriculum p{color:#d1d2e0}#ibma-course #curriculum a{color:#fff}
 
-/* Sky blue base palette — 2026-12-21 */
-:root{--sky:#cce9f5;--sky-light:#edf7fc;--sky-line:#bdd9e8;--mist:#edf7fc}
-.hero-stage{background:var(--sky)}
-.hero-photo:after{background:linear-gradient(90deg,var(--sky) 0%,transparent 15%)}
-.hero-rule{background:#559fbe}
-.hero-strip{background:var(--sky-light);border-color:var(--sky-line)}
-#recommended,#courses,#original-training{background:var(--sky-light)}
-#practice{background:#e0f0f8}
-.audience-paths a,.service-options a{border-color:var(--sky-line)}
-#strength .section-index,.value-number,.value-tag{color:#9ed9f2}
-.value-grid article{border-top-color:#537083}
-.course-picker label:has(input:checked){background:var(--sky-light);outline-color:#559fbe}
-.original-fee{border-top-color:#559fbe}
-.cta .section-index,.consultation-steps span{color:#9ed9f2}
-@media(max-width:760px){.hero-stage{background:var(--sky)}}
+/* Editorial sky accents — 2026-12-21 */
+:root{--sky:#b7dce9;--sky-light:#f5f9fb;--sky-line:#d5e5ec;--mist:#f5f9fb;--accent:#34697d}
+.site-head{padding:26px 0}
+.hero{padding:0 32px}
+.hero-stage{background:#fff;border-radius:0;grid-template-columns:46% 54%;min-height:650px;overflow:hidden}
+.hero-copy{padding:56px 42px 48px 28px;border-top:1px solid var(--sky-line)}
+.hero .eyebrow{margin-bottom:36px;color:#69747b}
+.eyebrow>span{color:#34697d;font-size:11px;letter-spacing:.2em}
+.hero h1{font-size:clamp(38px,4vw,60px);font-weight:500;line-height:1.3;letter-spacing:-.04em}
+.hero h1 .hero-certification{font-size:10px;letter-spacing:.1em;color:#69747b}
+.hero-rule{width:64px;height:2px;background:var(--sky);margin-top:28px}
+.hero-promise{font-size:clamp(19px,1.8vw,26px);line-height:1.8;font-weight:400;margin-top:28px}
+.hero-photo:after{display:none}
+.hero-photo{border-bottom:8px solid var(--sky)}
+.hero-photo figcaption{background:#ffffffdc;font-size:9px;letter-spacing:.08em}
+.hero-visit{color:#34697d;font-size:12px}
+.hero .btn,.btn,.fixed-cta .btn{border-radius:0;box-shadow:none}
+.hero-strip{background:#fff;border-bottom:1px solid var(--sky-line)}
+.hero-strip>div{border-color:var(--sky-line)}
+#recommended,#courses{background:var(--sky-light)}
+#practice{background:#fff}
+#original-training{background:#f1f6f9}
+.section-index{color:#34697d;letter-spacing:.18em}
+.audience-paths a,.service-options a{background:#fff;border:0;border-top:2px solid var(--sky);padding:32px}
+.audience-paths em,.service-options em{color:#34697d}
+#strength .section-index,.value-number,.value-tag{color:var(--sky)}
+.value-grid article{border-top-color:#48545d}
+.course-picker label:has(input:checked){background:var(--sky-light);outline-color:#719cad}
+.original-fee{border-top-color:#719cad}
+.cta .section-index,.consultation-steps span{color:var(--sky)}
+@media(max-width:760px){
+ .site-head{padding:22px 0}
+ .hero{padding:0}
+ .hero-stage{background:#fff;min-height:0;overflow:hidden}
+ .hero-copy{display:contents}
+ .hero .eyebrow{order:0;padding:24px 24px 0;margin:0;font-size:10px}
+ .hero h1{order:1;padding:26px 24px 0;font-size:clamp(34px,10vw,46px);line-height:1.3;font-weight:500}
+ .hero h1 .hero-certification{font-size:9px;margin-bottom:14px}
+ .hero-rule{width:48px;margin-top:22px}
+ .hero-promise{order:2;padding:18px 24px 0;margin:0;font-size:clamp(16px,4.7vw,21px)!important;line-height:1.8;letter-spacing:-.025em}
+ .hero-photo{order:3;margin:28px 0 0;height:330px;min-height:330px;border-bottom:5px solid var(--sky)}
+ .hero .lead{order:4;font-size:12px;padding:0 24px;margin:24px 0 0}
+ .hero-season{order:5;margin:16px 24px 0!important}
+ .hero-visit{order:6;margin:12px 24px 0;font-size:11px}
+ .hero .actions{order:7;padding:0 24px;margin-top:22px}
+ .hero .note{order:8;padding:0 24px 28px}
+ .hero-strip>div{padding:22px 24px}
+ .audience-paths a,.service-options a{padding:26px 24px}
+}
+
 
 </style>
 </head>
